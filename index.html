@@ -1,0 +1,1186 @@
+<!doctype html>
+<!--
+  بحث الصحة واللياقة البدنية التفاعلي
+  أثر النشاط البدني المنتظم في تحسين الصحة واللياقة البدنية لدى الطلاب
+  إعداد الطالب: ابراهيم رضوان — الثالث ثانوي (أ) — ثانوية الركوبة — ١٤٤٨هـ
+
+-->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>أثر النشاط البدني المنتظم في تحسين الصحة واللياقة البدنية لدى الطلاب</title>
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f2f6f3; --surface:#ffffff; --surface-alt:#e8f0ea;
+  --text:#14231e; --dim:#5b6f66; --border:#d5e0d8;
+  --accent:#0b5d4e; --on-accent:#ffffff; --fire:#e86a33; --lime:#5d8a1e;
+  --radius:14px;
+  --font-sans:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;
+  --font-display:"Traditional Arabic",Amiri,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0e1f1a; --surface:#16302a; --surface-alt:#1c3d34;
+    --text:#eef5f0; --dim:#a3bcb0; --border:#2a4a40;
+    --accent:#2fae8f; --on-accent:#06231c; --fire:#ff8a54; --lime:#b5d96a;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-sans);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+button,input,select,summary{min-height:2.25rem;font-family:inherit}
+button{cursor:pointer}
+h1,h2,.font-display{font-family:var(--font-display)}
+section{scroll-margin-top:6rem;padding:2.5rem 1rem}
+.wrap{max-width:48rem;margin:0 auto}
+section .wrap>*{margin:0 0 1rem}
+.kicker{color:var(--fire);font-weight:700;font-size:.95rem;margin-bottom:.25rem}
+h2{font-size:2rem;line-height:1.4;color:var(--accent);margin:0 0 1.25rem}
+h3{font-size:1.25rem;margin:1.5rem 0 .5rem}
+p,li{line-height:2}
+ul,ol{padding-inline-start:1.5rem}
+li{margin-bottom:.25rem}
+.dim{color:var(--dim)} .small{font-size:.9rem} .center{text-align:center}
+.caption{text-align:center;font-size:.9rem;font-weight:700;color:var(--dim);margin-bottom:.5rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem}
+.alt{background:var(--surface-alt);border-radius:var(--radius);padding:.75rem 1rem}
+.dashed{border:1px dashed var(--border);background:var(--surface);border-radius:var(--radius);padding:2rem 1rem;text-align:center;color:var(--dim)}
+.accent-box{border:2px solid var(--accent);background:var(--surface);border-radius:var(--radius);padding:1rem}
+a{color:var(--accent);font-weight:600}
+.ltr{direction:ltr;unicode-bidi:embed;word-break:break-all}
+
+/* شريط التنقل */
+header.topbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--border)}
+.topbar-row{max-width:48rem;margin:0 auto;display:flex;align-items:center;gap:.5rem;padding:.6rem 1rem}
+.pill{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:.35rem 1rem;font-weight:700;font-size:.95rem}
+.active-label{flex:1;text-align:center;font-size:.9rem;font-weight:600;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.progress-track{height:4px;background:var(--border)}
+.progress-fill{height:100%;background:var(--fire);width:0;transition:width .15s}
+nav.menu{max-width:48rem;margin:0 auto;padding:0 1rem 1rem;max-height:70vh;overflow-y:auto}
+nav.menu ul{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+nav.menu li{margin:0;border-top:1px solid var(--border)}
+nav.menu li:first-child{border-top:none}
+nav.menu button{width:100%;display:flex;gap:.75rem;align-items:center;background:none;border:none;color:var(--text);padding:.75rem 1rem;font-weight:600;text-align:start;font-size:1rem}
+nav.menu button.current{color:var(--fire)}
+nav.menu .num{width:1.5rem;text-align:center;color:var(--dim);font-size:.9rem}
+[hidden]{display:none!important}
+
+/* الغلاف */
+.cover{text-align:center;padding-top:1.5rem}
+.cover h1{font-size:2.6rem;line-height:1.5;color:var(--accent);margin:.5rem 0}
+.cover .subtitle{font-size:1.15rem;color:var(--dim)}
+.hero-art{margin:1.5rem auto 0;max-width:100%;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:linear-gradient(160deg,var(--surface-alt),var(--surface))}
+.hero-art svg{display:block;width:100%;height:auto}
+dl.info{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;max-width:36rem;margin:1.5rem auto 0;text-align:start}
+dl.info div{background:var(--surface);padding:.75rem 1rem}
+dl.info dt{font-size:.9rem;font-weight:600;color:var(--dim)}
+dl.info dd{margin:0;font-size:1.1rem;font-weight:700}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-top:1.5rem}
+.btn{border-radius:999px;padding:.7rem 1.75rem;font-size:1.05rem;font-weight:700;border:2px solid transparent}
+.btn-solid{background:var(--accent);color:var(--on-accent)}
+.btn-fire{background:none;border-color:var(--fire);color:var(--fire)}
+.btn-ghost{background:none;border-color:var(--border);color:var(--text)}
+
+/* الجداول */
+.table-box{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th{background:var(--accent);color:var(--on-accent);text-align:start;padding:.6rem .75rem;font-weight:700}
+td{border-top:1px solid var(--border);padding:.6rem .75rem;vertical-align:top;line-height:1.8}
+tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface-alt) 55%,transparent)}
+
+/* بطاقات قابلة للفتح (الفرضيات والدراسات) */
+details.expand{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:.75rem}
+details.expand summary{list-style:none;display:flex;align-items:center;gap:.75rem;padding:.75rem 1rem;font-weight:600;line-height:1.9;cursor:pointer}
+details.expand summary::-webkit-details-marker{display:none}
+details.expand summary::after{content:"◂";color:var(--dim);flex-shrink:0}
+details.expand[open] summary::after{content:"▾"}
+details.expand .body{border-top:1px solid var(--border);padding:.75rem 1rem}
+details.expand .body p{margin:0}
+.badge{flex-shrink:0;background:var(--fire);color:#fff;border-radius:999px;padding:.1rem .65rem;font-size:.8rem;font-weight:700}
+
+/* الفهارس */
+.index-list{list-style:none;margin:0 0 1rem;padding:0;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.index-list li{margin:0;border-top:1px solid var(--border)}
+.index-list li:first-child{border-top:none}
+.index-list button{width:100%;display:flex;gap:.75rem;align-items:center;background:none;border:none;color:var(--text);padding:.75rem 1rem;font-weight:600;text-align:start;font-size:1rem}
+.index-list .num{width:1.5rem;text-align:center;color:var(--dim);font-size:.9rem}
+.index-list .grow{flex:1}
+.index-list .arrow{color:var(--fire)}
+
+/* أدوات تفاعلية */
+fieldset{border:1px solid var(--border);background:var(--surface);border-radius:var(--radius);padding:.75rem 1rem;margin:0 0 .75rem}
+legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.q-text{margin:0 0 .5rem;line-height:1.9}
+.q-num{font-weight:700;color:var(--accent)}
+.opt-row{display:flex;gap:.5rem}
+.opt{flex:1;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--text);padding:.45rem .75rem;font-weight:600}
+.opt[aria-checked="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.meter{display:flex;align-items:center;gap:.75rem;background:var(--surface-alt);border-radius:var(--radius);padding:.75rem 1rem;margin-bottom:.75rem}
+.meter .track{flex:1;height:.65rem;border-radius:999px;background:var(--border);overflow:hidden}
+.meter .fill{height:100%;background:var(--fire);border-radius:999px;transition:width .3s}
+.score-box{border:2px solid var(--accent);background:var(--surface);border-radius:var(--radius);padding:1rem;text-align:center}
+.score-num{font-size:2.4rem;font-weight:800;color:var(--accent);margin:.25rem 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+label.field{display:block}
+label.field span{display:block;font-size:.9rem;font-weight:600;margin-bottom:.25rem}
+input[type="number"]{width:100%;border:1px solid var(--border);background:var(--bg);color:var(--text);border-radius:.6rem;padding:.5rem .75rem;text-align:center;font-size:1.1rem;font-weight:600}
+.metric-title{font-weight:700;margin:0}
+.metric-hint{font-size:.9rem;color:var(--dim);margin:0 0 .75rem}
+.change{font-size:.95rem;font-weight:700;margin:.5rem 0 0}
+.up{color:var(--lime)} .down{color:var(--fire)}
+.chart-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem}
+.chart-box svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:1rem;font-size:.9rem;font-weight:600;margin-bottom:.5rem}
+.legend i{display:inline-block;width:.8rem;height:.8rem;border-radius:.25rem;margin-inline-end:.35rem;vertical-align:-1px}
+.bmi-scale{position:relative;margin-top:.75rem;direction:ltr}
+.bmi-bar{display:flex;height:.75rem;border-radius:999px;overflow:hidden}
+.bmi-marker{position:absolute;top:-4px;width:6px;height:20px;border-radius:3px;background:var(--text);transition:left .3s}
+.bmi-ticks{display:flex;justify-content:space-between;font-size:.75rem;color:var(--dim);direction:ltr;margin-top:.25rem}
+.week-tabs{display:flex;gap:.5rem;margin-bottom:.75rem}
+.week-tab{flex:1;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);padding:.45rem .5rem;font-weight:700}
+.week-tab small{display:block;font-size:.75rem;font-weight:600;opacity:.8}
+.week-tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.day-head{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin:0 0 .5rem}
+.task{display:flex;align-items:center;gap:.75rem;padding:.55rem .5rem;border-radius:.6rem;cursor:pointer;line-height:1.7}
+.task:hover{background:var(--surface-alt)}
+.task input{width:1.3rem;height:1.3rem;flex-shrink:0;accent-color:#0b5d4e}
+.task.done span{color:var(--dim);text-decoration:line-through}
+.week-progress{display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem}
+.week-progress .lbl{width:6rem;flex-shrink:0;font-size:.9rem;font-weight:600}
+.week-progress .track{flex:1;height:1rem;border-radius:.4rem;background:var(--surface-alt);overflow:hidden}
+.week-progress .fill{height:100%;background:var(--accent);border-radius:.4rem;transition:width .4s}
+.week-progress .pct{width:3rem;flex-shrink:0;font-weight:700}
+.refs li{margin-bottom:1rem;line-height:1.9}
+.notice{max-width:48rem;margin:1rem auto 0;background:var(--surface-alt);border-radius:var(--radius);padding:.75rem 1rem;text-align:center;font-weight:600}
+footer{border-top:1px solid var(--border);padding:2rem 1rem;text-align:center}
+footer .t{font-family:var(--font-display);font-size:1.25rem;font-weight:700;color:var(--accent)}
+.print-bar{position:sticky;top:0;z-index:41;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.75rem 1rem}
+.print-bar p{margin:0;font-weight:600;line-height:1.7}
+.print-bar button{flex-shrink:0;border:none;border-radius:999px;background:var(--on-accent);color:var(--accent);padding:.4rem 1rem;font-weight:700}
+
+/* وضع الطباعة */
+body.print-mode{--bg:#fff;--surface:#fff;--surface-alt:#f4f4f4;--text:#111;--dim:#444;--border:#ccc;--accent:#0b5d4e;--on-accent:#fff;color-scheme:light}
+body.print-mode .no-print{display:none!important}
+@media print{
+  .no-print,.print-bar,header.topbar{display:none!important}
+  body{background:#fff}
+  section{padding:1.2rem 0}
+}
+@media (max-width:480px){
+  .cover h1{font-size:2rem}
+  h2{font-size:1.6rem}
+  dl.info{grid-template-columns:1fr 1fr}
+  .week-progress .lbl{width:5rem}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar no-print">
+  <div class="topbar-row">
+    <button type="button" class="pill" id="menuBtn" aria-expanded="false" aria-label="فتح فهرس أقسام البحث">☰ الفهرس</button>
+    <span class="active-label" id="activeLabel">صفحة العنوان</span>
+    <button type="button" class="pill" id="printBtn" aria-label="عرض نسخة الطباعة">🖨 طباعة</button>
+  </div>
+  <div class="progress-track" role="progressbar" aria-label="تقدم قراءة البحث" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="readProgress">
+    <div class="progress-fill" id="readProgressFill"></div>
+  </div>
+  <nav class="menu" id="menuNav" aria-label="أقسام البحث" hidden>
+    <ul id="menuList"></ul>
+  </nav>
+</header>
+
+<div class="print-bar" id="printBar" hidden>
+  <p>عرض الطباعة: اطبع من متصفحك أو جهازك، أو احفظ نسخة PDF منه.</p>
+  <button type="button" id="exitPrintBtn">عودة للعرض التفاعلي</button>
+</div>
+
+<p class="notice no-print" id="notice" role="status" hidden></p>
+
+<main>
+<!-- ١) صفحة العنوان -->
+<section id="cover" class="cover">
+  <div class="wrap">
+    <p class="kicker">بحث علمي عملي — مادة الصحة واللياقة البدنية</p>
+    <h1>أثر النشاط البدني المنتظم في تحسين الصحة واللياقة البدنية لدى الطلاب</h1>
+    <p class="subtitle">دراسة علمية عملية بقياس قبلي وبعدي وبرنامج متدرج لأربعة أسابيع</p>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 720 300" role="img" aria-label="">
+        <circle cx="600" cy="70" r="42" fill="#e86a33" opacity="0.85"/>
+        <path d="M0 250 Q180 190 360 235 T720 220 V300 H0 Z" fill="#0b5d4e" opacity="0.35"/>
+        <path d="M0 275 Q220 225 440 262 T720 255 V300 H0 Z" fill="#0b5d4e" opacity="0.6"/>
+        <g stroke="#0b5d4e" stroke-width="13" stroke-linecap="round" fill="none">
+          <circle cx="330" cy="72" r="24" fill="#0b5d4e" stroke="none"/>
+          <path d="M322 102 L292 162"/>
+          <path d="M312 122 L262 150"/>
+          <path d="M312 122 L368 96"/>
+          <path d="M292 162 L238 196 L206 246"/>
+          <path d="M292 162 L352 188 L398 160"/>
+        </g>
+        <g fill="#e86a33">
+          <rect x="90" y="196" width="26" height="54" rx="6"/>
+          <rect x="130" y="166" width="26" height="84" rx="6"/>
+          <rect x="170" y="132" width="26" height="118" rx="6"/>
+        </g>
+        <path d="M470 200 c-14-26-58-18-58 10 c0 22 30 34 58 54 c28-20 58-32 58-54 c0-28-44-36-58-10z" fill="#d64541"/>
+        <polyline points="428,228 456,228 468,208 482,246 494,228 514,228" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <dl class="info">
+      <div><dt>إعداد الطالب</dt><dd>ابراهيم رضوان</dd></div>
+      <div><dt>المادة</dt><dd>الصحة واللياقة البدنية</dd></div>
+      <div><dt>الصف</dt><dd>الثالث ثانوي (أ)</dd></div>
+      <div><dt>المدرسة</dt><dd>ثانوية الركوبة</dd></div>
+      <div><dt>المعلم المشرف</dt><dd>أ. رفاعي عواجي</dd></div>
+      <div><dt>العام الدراسي</dt><dd>١٤٤٨هـ</dd></div>
+    </dl>
+    <div class="btn-row no-print">
+      <button type="button" class="btn btn-solid" data-jump="intro">ابدأ قراءة البحث</button>
+      <button type="button" class="btn btn-fire" data-jump="appendices">جرّب الاستبيان والقياسات</button>
+    </div>
+  </div>
+</section>
+
+<!-- الإقرار -->
+<section id="declaration">
+  <div class="wrap">
+    <p class="kicker">الصفحات التمهيدية</p>
+    <h2>الإقرار</h2>
+    <p>أقرّ أنا الطالب <strong>ابراهيم رضوان</strong> بأن هذا البحث بعنوان «أثر النشاط البدني المنتظم في تحسين الصحة واللياقة البدنية لدى الطلاب» من إعدادي لمادة الصحة واللياقة البدنية، وأنه لم يُقدَّم من قبل لأي جهة أخرى، وأن المعلومات النظرية الواردة فيه موثقة بمراجعها ومصادرها في قائمة المراجع، وأن البيانات العملية لا تُسجَّل إلا بعد تطبيقها فعليًا دون افتراض نتائج مسبقة.</p>
+    <div class="grid2">
+      <p>الطالب: ابراهيم رضوان<br>التوقيع: …………………</p>
+      <p>المعلم المشرف: أ. رفاعي عواجي<br>التوقيع: …………………</p>
+    </div>
+    <p class="dim">وتُؤخذ موافقة إدارة المدرسة وولي الأمر قبل تطبيق البرنامج العملي والقياسات على العينة، ويحق لأي طالب الانسحاب في أي وقت دون أي أثر عليه.</p>
+  </div>
+</section>
+
+<!-- الشكر والتقدير -->
+<section id="thanks">
+  <div class="wrap">
+    <p class="kicker">الصفحات التمهيدية</p>
+    <h2>الشكر والتقدير</h2>
+    <p>أتقدم بخالص الشكر والتقدير إلى معلمي المشرف <strong>أ. رفاعي عواجي</strong> على توجيهه ومتابعته خلال إعداد هذا البحث وتطبيقه العملي، وإلى إدارة <strong>ثانوية الركوبة</strong> ومعلميها على إتاحة الفرصة لتطبيق البرنامج والقياسات داخل المدرسة، وإلى زملائي الطلاب المشاركين في العينة على تعاونهم والتزامهم، وإلى أسرتي على دعمها وتشجيعها الدائم.</p>
+  </div>
+</section>
+
+<!-- الملخص -->
+<section id="abstract">
+  <div class="wrap">
+    <p class="kicker">الصفحات التمهيدية</p>
+    <h2>ملخص البحث</h2>
+    <p>يهدف هذا البحث إلى التعرف إلى أثر النشاط البدني المنتظم في تحسين الصحة واللياقة البدنية لدى الطلاب، من خلال دراسة علمية عملية تجمع بين الإطار النظري والتطبيق الميداني داخل المدرسة. اعتمد البحث المنهج الوصفي المسحي مقترنًا بقياس قبلي وبعدي لعناصر اللياقة البدنية، ويُقترح تطبيقه على عينة من عشرين إلى ثلاثين طالبًا يشاركون في برنامج نشاط بدني متدرج لمدة أربعة أسابيع، يبدأ من (٣٠) دقيقة ويصل تدريجيًا إلى (٦٠) دقيقة في اليوم، بما يتوافق مع توصية منظمة الصحة العالمية للفئة العمرية من خمس سنوات إلى سبع عشرة سنة.</p>
+    <p>وتُجمع البيانات بأدوات عملية هي: استبيان من (١٥) عبارة لقياس العادات الصحية، واختبارات ميدانية لعناصر اللياقة البدنية، وبطاقة متابعة يومية. ويتضمن البحث جداول نتائج جاهزة لتعبئتها بعد التطبيق الفعلي، دون افتراض نتائج مسبقة؛ أما الاستنتاجات فتستند إلى الأدبيات العلمية الموثقة التي تشير إلى أن النشاط البدني المنتظم يرتبط بتحسن اللياقة القلبية التنفسية وقوة العضلات وصحة العظام والمزاج والانتباه، وأن تقليل الخمول ووقت الشاشات يعزز هذه الفوائد.</p>
+    <p class="alt"><strong>الكلمات المفتاحية:</strong> النشاط البدني، الصحة، اللياقة البدنية، الطلاب، الخمول البدني، العادات الصحية.</p>
+  </div>
+</section>
+
+<!-- الفهارس -->
+<section id="indexes">
+  <div class="wrap">
+    <p class="kicker">الصفحات التمهيدية</p>
+    <h2>الفهارس</h2>
+    <h3>فهرس المحتويات</h3>
+    <ol class="index-list" id="contentsIndex"></ol>
+    <h3>فهرس الجداول</h3>
+    <ul class="index-list" id="tablesIndex"></ul>
+    <h3>فهرس الأشكال</h3>
+    <ul class="index-list" id="figuresIndex"></ul>
+  </div>
+</section>
+
+<!-- المقدمة -->
+<section id="intro">
+  <div class="wrap">
+    <p class="kicker">بداية البحث</p>
+    <h2>المقدمة</h2>
+    <p style="font-size:1.1rem">تُعد الصحة أساس قدرة الطالب على التعلم والمشاركة الفاعلة في حياته المدرسية والاجتماعية، ولا تتحقق الصحة بمجرد غياب المرض، بل بتوازن الجوانب البدنية والنفسية والاجتماعية. ويُعد النشاط البدني المنتظم من أهم السلوكيات التي تحافظ على هذا التوازن؛ فهو كل حركة يؤديها الجسم بواسطة العضلات وتتطلب استهلاك الطاقة، وتشمل اللعب والرياضة والمشي والتنقل والأنشطة اليومية.</p>
+    <p>ومع انتشار الأجهزة الإلكترونية وزيادة وقت الجلوس أمام الشاشات، تراجع مستوى الحركة اليومية لدى كثير من الطلاب، وهو ما حذرت منه وزارة الصحة السعودية التي تشير إلى أن نقص النشاط البدني من عوامل الخطر الرئيسة للإصابة بأمراض القلب والأوعية والسكري، وأن أكثر من (٨٠٪) من المراهقين في العالم يعانون نقص النشاط البدني. ومن هنا جاءت أهمية دراسة أثر النشاط البدني المنتظم في صحة الطلاب ولياقتهم، وتحويل هذه المعرفة إلى برنامج عملي قابل للتطبيق في المدرسة.</p>
+    <p>ويعرض هذا البحث إطاره العام وأدبياته ومنهجيته، ثم يقدم برنامجًا عمليًا متدرجًا لأربعة أسابيع وأدوات قياس تفاعلية — استبيانًا وقياسات قبلية وبعدية ومتتبعًا يوميًا — بحيث يتحول البحث من قراءة نظرية إلى تجربة يقيس فيها الطالب أثر الحركة في جسمه بنفسه.</p>
+  </div>
+</section>
+
+<!-- الإطار العام -->
+<section id="framework">
+  <div class="wrap">
+    <p class="kicker">الفصل الأول</p>
+    <h2>الإطار العام للدراسة</h2>
+    <h3>١-١ مشكلة البحث</h3>
+    <p>يُلاحظ في البيئة المدرسية أن عددًا من الطلاب يقضون وقتًا طويلًا في الجلوس، سواء في الحصص الدراسية أو أمام الشاشات بعد الدوام، مع قلة ممارسة النشاط البدني المنظم، ما قد ينعكس على لياقتهم البدنية ونشاطهم وتركيزهم. وتتمثل مشكلة البحث في الحاجة إلى التحقق عمليًا من أثر برنامج نشاط بدني منتظم ومتدرج في تحسين عناصر اللياقة البدنية والعادات الصحية لدى الطلاب، وقياس هذا الأثر بأدوات بسيطة وموضوعية قبل البرنامج وبعده.</p>
+    <h3>١-٢ أهمية البحث</h3>
+    <p>تكمن أهمية البحث في أنه يربط بين المعرفة الصحية والتطبيق العملي؛ فهو يساعد الطالب على فهم أثر الحركة في جسمه وتركيزه، ويمنح المدرسة أداة بسيطة لقياس لياقة الطلاب ومتابعتها، كما يشجع الأسرة على دعم العادات الصحية. وتزداد الأهمية لأن عادات النشاط التي تُبنى في سن المدرسة غالبًا ما تستمر مع الإنسان في مراحل عمره اللاحقة.</p>
+    <h3>١-٣ أهداف البحث</h3>
+    <ol>
+      <li>التعرف إلى مستوى النشاط البدني والعادات الصحية لدى الطلاب.</li>
+      <li>قياس عناصر اللياقة البدنية قبل تطبيق البرنامج العملي وبعده.</li>
+      <li>بناء برنامج نشاط بدني متدرج مناسب للطلاب لمدة أربعة أسابيع.</li>
+      <li>تقديم توصيات عملية للمدرسة والأسرة لتعزيز النشاط البدني وتقليل الخمول.</li>
+    </ol>
+    <h3>١-٤ أسئلة البحث</h3>
+    <p>يسعى البحث إلى الإجابة عن السؤال الرئيس الآتي: <strong>ما أثر النشاط البدني المنتظم في تحسين الصحة واللياقة البدنية لدى الطلاب؟</strong> ويتفرع عنه الأسئلة الآتية:</p>
+    <ol>
+      <li>ما مستوى النشاط البدني والعادات الصحية لدى الطلاب قبل تطبيق البرنامج؟</li>
+      <li>هل توجد فروق في عناصر اللياقة البدنية لدى الطلاب بين القياس القبلي والقياس البعدي بعد تطبيق البرنامج؟</li>
+      <li>ما العلاقة بين الانتظام في النشاط البدني وشعور الطالب بالنشاط والتركيز والمزاج؟</li>
+      <li>ما أبرز المعوقات التي تحد من ممارسة الطلاب للنشاط البدني بانتظام؟</li>
+    </ol>
+    <h3>١-٥ فرضيات البحث</h3>
+    <p class="no-print dim small">اضغط أي بطاقة لفتحها وقراءة كيفية اختبار الفرضية.</p>
+    <details class="expand">
+      <summary><span class="badge">رئيسة</span><span>يؤدي الانتظام في ممارسة النشاط البدني لمدة أربعة أسابيع إلى تحسن ملحوظ في عناصر اللياقة البدنية والعادات الصحية لدى الطلاب مقارنة بمستواهم قبل البرنامج.</span></summary>
+      <div class="body"><p>تُختبر بمقارنة القياسات القبلية والبعدية لعناصر اللياقة (جدول ٤ وشكل ١) ونتائج استبيان العادات الصحية قبل البرنامج وبعده؛ فإذا أظهرت البيانات تحسنًا واضحًا قُبلت الفرضية الرئيسة ورُفضت الصفرية، والعكس صحيح.</p></div>
+    </details>
+    <details class="expand">
+      <summary><span class="badge">فرعية ١</span><span>توجد فروق ذات دلالة عملية بين القياسين القبلي والبعدي في التحمل القلبي التنفسي لصالح القياس البعدي.</span></summary>
+      <div class="body"><p>يُقاس التحمل القلبي التنفسي باختبار الجري ٦ دقائق؛ وتُحسب نسبة التحسن = (البعدي − القبلي) ÷ القبلي × ١٠٠.</p></div>
+    </details>
+    <details class="expand">
+      <summary><span class="badge">فرعية ٢</span><span>توجد فروق بين القياسين القبلي والبعدي في القوة العضلية والمرونة لصالح القياس البعدي.</span></summary>
+      <div class="body"><p>تُقاس القوة والتحمل العضلي بتمريني الضغط والجلوس من الرقود خلال دقيقة، والمرونة باختبار الجلوس والوصول بالسنتيمتر.</p></div>
+    </details>
+    <details class="expand">
+      <summary><span class="badge">فرعية ٣</span><span>يرتبط الانتظام في النشاط البدني بتحسن شعور الطالب بالنشاط والتركيز والمزاج.</span></summary>
+      <div class="body"><p>تُختبر من عبارات محور «النوم والشعور بالنشاط والتركيز» في الاستبيان (العبارات ١٠–١٣) ومقارنتها قبل البرنامج وبعده، وربطها بنسبة إنجاز متتبع البرنامج.</p></div>
+    </details>
+    <details class="expand">
+      <summary><span class="badge">فرعية ٤</span><span>يقل وقت الخمول والجلوس أمام الشاشات لدى الطلاب بعد تطبيق البرنامج مقارنة بقبله.</span></summary>
+      <div class="body"><p>تُختبر من عبارتي محور «الخمول ووقت الشاشات» في الاستبيان (العبارة ٥ المعكوسة التصحيح والعبارة ٦) قبل البرنامج وبعده.</p></div>
+    </details>
+    <details class="expand">
+      <summary><span class="badge">صفرية</span><span>لا توجد فروق بين القياسين القبلي والبعدي في عناصر اللياقة البدنية والعادات الصحية لدى الطلاب بعد تطبيق برنامج النشاط البدني المنتظم.</span></summary>
+      <div class="body"><p>هي الفرضية التي يفترض الباحث عدم صحتها مبدئيًا، وتُختبر بالبيانات الفعلية؛ فإن أظهرت القياسات البعدية تحسنًا واضحًا رُفضت الصفرية وقُبلت الرئيسة، وإن لم يظهر تحسن بقيت الصفرية قائمة ونُوقشت الأسباب.</p></div>
+    </details>
+    <h3>١-٦ تعريف المصطلحات</h3>
+    <div id="table-terms" style="scroll-margin-top:6rem">
+      <p class="caption">جدول (١): التعريفات الإجرائية لمصطلحات البحث</p>
+      <div class="table-box"><table>
+        <thead><tr><th>المصطلح</th><th>التعريف الإجرائي في هذا البحث</th></tr></thead>
+        <tbody>
+          <tr><td>النشاط البدني</td><td>كل حركة يؤديها الجسم بالعضلات وتستهلك طاقة، كالمشي والجري واللعب والرياضة.</td></tr>
+          <tr><td>الصحة</td><td>حالة التوازن البدني والنفسي والاجتماعي، وليست مجرد غياب المرض.</td></tr>
+          <tr><td>اللياقة البدنية</td><td>قدرة الجسم على أداء الأنشطة اليومية بكفاءة ودون تعب مفرط، مع بقاء طاقة للاستمتاع بوقت الفراغ.</td></tr>
+          <tr><td>الخمول البدني</td><td>قلة الحركة وطول الجلوس، ومنه الجلوس المطول أمام الشاشات.</td></tr>
+          <tr><td>القياس القبلي والبعدي</td><td>قياس عناصر اللياقة قبل البرنامج وبعده للمقارنة وتحديد مقدار التغير.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <h3>١-٧ حدود البحث</h3>
+    <ul>
+      <li><strong>الحدود الموضوعية:</strong> أثر النشاط البدني المنتظم في الصحة واللياقة البدنية لدى الطلاب.</li>
+      <li><strong>الحدود البشرية:</strong> عينة من طلاب المدرسة تتراوح بين عشرين وثلاثين طالبًا.</li>
+      <li><strong>الحدود المكانية:</strong> المدرسة وساحاتها الرياضية.</li>
+      <li><strong>الحدود الزمانية:</strong> أربعة أسابيع لتطبيق البرنامج العملي، تسبقها قياسات قبلية وتليها قياسات بعدية.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- الأدبيات والدراسات السابقة -->
+<section id="literature">
+  <div class="wrap">
+    <p class="kicker">الفصل الثاني</p>
+    <h2>الأدبيات والدراسات السابقة</h2>
+    <h3>٢-١ مفهوم الصحة وأبعادها</h3>
+    <p>الصحة مفهوم شامل يتجاوز سلامة الجسم من الأمراض إلى جودة الحياة كاملة؛ فهي تشمل البعد البدني المتمثل في كفاءة أجهزة الجسم، والبعد النفسي المتمثل في الاستقرار الانفعالي والشعور بالرضا، والبعد الاجتماعي المتمثل في القدرة على التواصل وبناء العلاقات. وتتأثر صحة الطالب بعوامل متداخلة، منها التغذية والنوم والنشاط البدني والحالة النفسية والبيئة المدرسية والأسرية، ولذلك فإن تحسين أي عامل منها ينعكس إيجابًا على بقية العوامل. ويحتل النشاط البدني مكانة محورية بين هذه العوامل، لأنه يؤثر في القلب والرئتين والعضلات والعظام والوزن والمزاج والنوم والانتباه في آن واحد. ولهذا توصي الجهات الصحية العالمية والمحلية بجعل الحركة جزءًا يوميًا من حياة الطالب، لا نشاطًا موسميًا مرتبطًا بالمناسبات الرياضية فقط.</p>
+    <h3>٢-٢ عناصر اللياقة البدنية المرتبطة بالصحة</h3>
+    <p>تتكون اللياقة البدنية المرتبطة بالصحة من عناصر أساسية يمكن قياسها باختبارات ميدانية بسيطة وآمنة داخل المدرسة، ويوضح الجدول الآتي هذه العناصر واختبارات قياسها المستخدمة في هذا البحث:</p>
+    <div id="table-fitness" style="scroll-margin-top:6rem">
+      <p class="caption">جدول (٢): عناصر اللياقة البدنية وطرق قياسها الميدانية</p>
+      <div class="table-box"><table>
+        <thead><tr><th>العنصر</th><th>المقصود به</th><th>اختبار القياس</th></tr></thead>
+        <tbody>
+          <tr><td>التحمل القلبي التنفسي</td><td>قدرة القلب والرئتين على تزويد العضلات بالأكسجين أثناء الجهد المستمر.</td><td>الجري أو المشي السريع لمسافة محددة، أو اختبار الخطوات ثلاث دقائق وقياس النبض بعده.</td></tr>
+          <tr><td>القوة العضلية</td><td>قدرة العضلة على بذل أقصى جهد في مرة واحدة.</td><td>الوثب العريض من الثبات، أو قبضة اليد إن توفر جهاز قياسها.</td></tr>
+          <tr><td>التحمل العضلي</td><td>قدرة العضلات على تكرار الجهد دون تعب سريع.</td><td>عدد مرات تمرين الضغط أو الجلوس من الرقود في دقيقة واحدة.</td></tr>
+          <tr><td>المرونة</td><td>مدى حركة المفاصل وقدرة العضلات على الاستطالة.</td><td>اختبار الجلوس والوصول نحو أصابع القدمين وقياس المسافة بالسنتيمتر.</td></tr>
+          <tr><td>التركيب الجسمي</td><td>نسبة الدهون إلى العضلات والعظام في الجسم.</td><td>يُقدَّر بمؤشر كتلة الجسم من الطول والوزن، ويُستخدم للفرز لا للتشخيص.</td></tr>
+          <tr><td>الرشاقة والتوازن</td><td>التحكم في الجسم أثناء الحركة وتغيير الاتجاه بسرعة.</td><td>الوقوف على قدم واحدة، والجري المتعرج بين أقماع للمراهقين.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <h3>٢-٣ توصية منظمة الصحة العالمية</h3>
+    <p>تنص إرشادات منظمة الصحة العالمية لعام ٢٠٢٠م بشأن النشاط البدني والسلوك الخامل على أن الأطفال والمراهقين من خمس سنوات إلى سبع عشرة سنة ينبغي أن يمارسوا نشاطًا بدنيًا متوسطًا إلى شديد بمعدل (٦٠) دقيقة يوميًا على الأقل في معظم أيام الأسبوع، مع إدراج أنشطة تقوية العضلات والعظام ثلاث مرات أسبوعيًا على الأقل، وتقليل وقت السلوك الخامل وخاصة وقت الشاشات الترفيهي. ويمكن تجميع الستين دقيقة من أنشطة متنوعة على مدار اليوم — التربية البدنية واللعب والمشي والأنشطة المنزلية — ولا يلزم أداؤها دفعة واحدة. وهذا هو الأساس الذي بُني عليه البرنامج العملي في هذا البحث بتدرجه من ٣٠ إلى ٦٠ دقيقة.</p>
+    <h3>٢-٤ فوائد النشاط البدني المنتظم</h3>
+    <ul>
+      <li><strong>فوائد بدنية:</strong> تقوية القلب والرئتين والعضلات والعظام، والحفاظ على وزن صحي، وخفض خطر الإصابة بالسكري من النوع الثاني وأمراض القلب مستقبلًا.</li>
+      <li><strong>فوائد نفسية:</strong> تحسين المزاج وتقليل التوتر والقلق وأعراض الاكتئاب، ورفع الثقة بالنفس والشعور بالإنجاز.</li>
+      <li><strong>فوائد دراسية:</strong> دعم الانتباه والذاكرة والتركيز داخل الحصة، وهو ما تؤكده مراكز السيطرة على الأمراض والوقاية منها (CDC) التي تربط النشاط البدني بتحسن الأداء الأكاديمي.</li>
+      <li><strong>فوائد اجتماعية:</strong> تنمية التعاون والروح الرياضية واحترام القواعد وبناء الصداقات من خلال الأنشطة الجماعية.</li>
+    </ul>
+    <h3>٢-٥ مخاطر الخمول ووقت الشاشات</h3>
+    <p>يؤدي طول الجلوس وقلة الحركة إلى ضعف اللياقة وزيادة الوزن وآلام الظهر والرقبة وضعف التركيز، كما يرتبط الإفراط في وقت الشاشات باضطراب النوم وزيادة الوزن وانخفاض التحصيل الدراسي وتدهور الصحة النفسية لدى الشباب وفق ما تشير إليه (CDC). ولا يعني ذلك منع الشاشات كليًا، بل تنظيم وقتها واستبدال جزء منه بأنشطة حركية ممتعة، وأخذ فواصل حركية قصيرة أثناء المذاكرة.</p>
+    <h3>٢-٦ التغذية والنوم بوصفهما مكملين للنشاط البدني</h3>
+    <p>لا تكتمل فائدة النشاط البدني دون تغذية متوازنة ونوم كافٍ؛ فالغذاء الصحي الغني بالخضروات والفواكه والحبوب الكاملة والبروتين ومنتجات الألبان، مع شرب الماء بدل المشروبات المحلاة، يدعم النمو وبناء العضلات والعظام. كما يحتاج الأطفال والمراهقون إلى نوم أكثر من البالغين، وتؤدي قلة النوم إلى زيادة الشهية وقلة الرغبة في الحركة وضعف الانتباه، ولذلك يرصد البحث عادات النوم والتغذية ضمن الاستبيان وبطاقة المتابعة.</p>
+    <h3>٢-٧ دراسات سابقة وتعقيب عليها</h3>
+    <details class="expand">
+      <summary><span class="badge">دراسة</span><span>Bull et al. (2020) — إرشادات منظمة الصحة العالمية للنشاط البدني والسلوك الخامل</span></summary>
+      <div class="body"><p>عرضت الدراسة إرشادات منظمة الصحة العالمية لعام ٢٠٢٠م للنشاط البدني والسلوك الخامل، وخلصت إلى أن ممارسة الأطفال والمراهقين نشاطًا متوسطًا إلى شديد بمعدل (٦٠) دقيقة يوميًا تحقق فوائد صحية، مع التوصية بأنشطة تقوية العضلات وتقليل السلوك الخامل لجميع الفئات العمرية. وهي المرجع الذي استند إليه هذا البحث في تحديد هدف الستين دقيقة والتدرج نحوه.</p></div>
+    </details>
+    <details class="expand">
+      <summary><span class="badge">دراسة</span><span>Rasberry et al. (2011) — النشاط البدني المدرسي والأداء الأكاديمي</span></summary>
+      <div class="body"><p>مراجعة منهجية لخمسين دراسة حول العلاقة بين النشاط البدني المدرسي والأداء الأكاديمي، وجدت أن (٥٠٫٥٪) من العلاقات المدروسة كانت إيجابية، و(٤٨٪) غير دالة، و(١٫٥٪) فقط سلبية، ما يعني أن النشاط البدني إما يرتبط إيجابًا بالتحصيل أو لا يضر به. وتدعم هذه النتيجة فرضية هذا البحث المتعلقة بالنشاط والتركيز.</p></div>
+    </details>
+    <p><strong>التعقيب:</strong> تتفق الدراسات السابقة على أهمية النشاط البدني لصحة الطالب وتحصيله، غير أنها أُجريت في بيئات مختلفة وبعينات كبيرة؛ ويتميز البحث الحالي بتطبيقه العملي المصغر داخل المدرسة، وقياسه المباشر لعناصر اللياقة قبل برنامج متدرج وبعده، بما يناسب إمكانات الطالب والمدرسة. كما يضيف البحث الحالي رصدًا للعادات المصاحبة — الشاشات والتغذية والنوم — لأن أثر النشاط لا ينفصل عنها.</p>
+  </div>
+</section>
+
+<!-- المنهجية والإجراءات -->
+<section id="methodology">
+  <div class="wrap">
+    <p class="kicker">الفصل الثالث</p>
+    <h2>المنهجية والإجراءات</h2>
+    <h3>٣-١ منهج البحث</h3>
+    <p>اعتمد البحث المنهج الوصفي المسحي لوصف مستوى النشاط البدني والعادات الصحية لدى الطلاب، مقترنًا بتصميم القياس القبلي والبعدي لمجموعة واحدة؛ إذ تُقاس عناصر اللياقة البدنية قبل تطبيق البرنامج العملي ثم تُقاس بعد انتهائه بالأدوات نفسها والظروف نفسها قدر الإمكان، لمقارنة النتائج وتحديد أثر البرنامج.</p>
+    <h3>٣-٢ مجتمع البحث وعينته وطريقة اختيارها</h3>
+    <p>يتكون مجتمع البحث من طلاب المدرسة، وتُختار عينة قصدية أو عشوائية بسيطة تتراوح بين عشرين وثلاثين طالبًا من صف أو صفين، بشرط موافقة إدارة المدرسة وولي الأمر، وخلو الطالب من موانع صحية تمنع ممارسة النشاط البدني، مع مراعاة الفروق الفردية وتكييف الأنشطة لمن يحتاج ذلك.</p>
+    <h3>٣-٣ متغيرات البحث</h3>
+    <ul>
+      <li><strong>المتغير المستقل:</strong> برنامج النشاط البدني المنتظم المتدرج لمدة أربعة أسابيع.</li>
+      <li><strong>المتغيرات التابعة:</strong> عناصر اللياقة البدنية (التحمل، القوة، المرونة)، والعادات الصحية، والشعور بالنشاط والتركيز.</li>
+      <li><strong>متغيرات مضبوطة قدر الإمكان:</strong> زمن القياس ومكانه وأدواته وتعليماته في القياسين القبلي والبعدي.</li>
+    </ul>
+    <h3>٣-٤ أدوات جمع البيانات وصدقها وثباتها</h3>
+    <ol>
+      <li><strong>استبيان العادات الصحية:</strong> (١٥) عبارة بمقياس ثلاثي (دائمًا، أحيانًا، نادرًا) يغطي النشاط والخمول والشاشات والتغذية والنوم والشعور بالنشاط (ملحق ١).</li>
+      <li><strong>اختبارات اللياقة البدنية الميدانية:</strong> الواردة في جدول (٢)، وتُجرى بإشراف المعلم وبعد إحماء مناسب.</li>
+      <li><strong>بطاقة المتابعة اليومية:</strong> يسجل فيها الطالب دقائق النشاط ونوعه ووقت الشاشات وساعات النوم وشعوره بالنشاط (ملحق ٢)، وهي متتبع البرنامج التفاعلي أدناه.</li>
+    </ol>
+    <p><strong>الصدق:</strong> يُتحقق من صدق محتوى الأدوات بعرض الاستبيان واختبارات اللياقة على المعلم المشرف للتأكد من وضوح العبارات ومناسبتها لعمر الطلاب وارتباطها بأسئلة البحث وفرضياته، وتعديل ما يلزم قبل التطبيق. <strong>الثبات:</strong> يُدعم بتوحيد ظروف القياسين القبلي والبعدي — الأدوات والتعليمات والمكان والزمن قدر الإمكان — وبإعادة شرح طريقة أداء كل اختبار وتجربته تجربة أولية قبل التسجيل، حتى تعكس الفروق أثر البرنامج لا اختلاف ظروف القياس.</p>
+    <h3>٣-٥ البرنامج العملي المقترح (أربعة أسابيع)</h3>
+    <p>يُبنى البرنامج على مبدأ التدرج؛ فيبدأ الطلاب من مستوى قريب من عاداتهم الحالية ثم تزداد المدة والشدة أسبوعيًا حتى بلوغ توصية الستين دقيقة، مع تنويع الأنشطة بين هوائية وتقوية عضلات وعظام ومرونة، وتوزيعها على خمسة أيام أسبوعيًا على الأقل داخل المدرسة وخارجها.</p>
+    <div id="table-program" style="scroll-margin-top:6rem">
+      <p class="caption">جدول (٣): خطة البرنامج العملي المتدرج</p>
+      <div class="table-box"><table>
+        <thead><tr><th>الأسبوع</th><th>المدة اليومية</th><th>محتوى الأنشطة</th></tr></thead>
+        <tbody>
+          <tr><td>الأول</td><td>30 دقيقة</td><td>مشي سريع ولعب حر وألعاب جماعية خفيفة وإطالات بسيطة، وتقليل وقت الشاشات نصف ساعة.</td></tr>
+          <tr><td>الثاني</td><td>40 دقيقة</td><td>مشي وجري خفيف متقطع، ونط الحبل، وتمارين وزن الجسم (ضغط وقرفصاء) يومين.</td></tr>
+          <tr><td>الثالث</td><td>50 دقيقة</td><td>ألعاب كرة وسباقات قصيرة، وتقوية عضلات وعظام (وثب وتسلق آمن) ثلاثة أيام، ومرونة.</td></tr>
+          <tr><td>الرابع</td><td>60 دقيقة</td><td>نشاط متوسط إلى شديد متنوع، وتقوية عضلات وعظام ثلاثة أيام، وتثبيت العادة اليومية.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <h3>٣-٦ نموذج جلسة نشاط واحدة (٦٠ دقيقة)</h3>
+    <div class="table-box"><table>
+      <thead><tr><th>الجزء</th><th>الزمن</th><th>المحتوى</th></tr></thead>
+      <tbody>
+        <tr><td>الإحماء</td><td>١٠ دقائق</td><td>مشي متدرج وحركات مفاصل وإطالات خفيفة.</td></tr>
+        <tr><td>النشاط الرئيس</td><td>٤٠ دقيقة</td><td>نشاط هوائي (جري أو لعب كرة) يتخلله تمرينا تقوية بوزن الجسم.</td></tr>
+        <tr><td>التهدئة</td><td>١٠ دقائق</td><td>مشي بطيء وإطالات وتنفس عميق وشرب الماء.</td></tr>
+      </tbody>
+    </table></div>
+    <h3>٣-٧ تنبيهات السلامة</h3>
+    <ul>
+      <li>البدء بالتدرج وعدم القفز إلى الشدة العالية مباشرة، مع إحماء وتهدئة في كل جلسة.</li>
+      <li>ارتداء حذاء وملابس رياضية مناسبة، وشرب الماء قبل النشاط وأثناءه وبعده.</li>
+      <li>التوقف فورًا عند الشعور بدوخة أو ألم في الصدر أو ضيق نفس غير معتاد، وإبلاغ المعلم.</li>
+      <li>مراعاة حرارة الجو، وتجنب النشاط الشديد في أوقات الذروة، واستشارة الطبيب لمن لديه حالة صحية خاصة.</li>
+    </ul>
+    <h3>٣-٨ إجراءات التطبيق</h3>
+    <ol>
+      <li>الحصول على موافقة إدارة المدرسة وأولياء الأمور، وتحديد العينة.</li>
+      <li>إجراء القياسات القبلية وتوزيع الاستبيان على العينة.</li>
+      <li>تنفيذ برنامج الأسابيع الأربعة وفق جدول (٣) مع المتابعة اليومية.</li>
+      <li>إعادة القياسات والاستبيان بعد انتهاء البرنامج بالأدوات والظروف نفسها.</li>
+      <li>تفريغ البيانات في جدولي النتائج (٤) و(٥) ومناقشتها في ضوء الفرضيات والأدبيات.</li>
+    </ol>
+    <h3>٣-٩ المعالجة الإحصائية والتحليل</h3>
+    <p>تُفرَّغ البيانات وتُحسب التكرارات والنسب المئوية لاستجابات الاستبيان، والمتوسطات الحسابية لنتائج اختبارات اللياقة في القياسين القبلي والبعدي، ومقدار التغير ونسبته المئوية لكل عنصر، وتُمثَّل النتائج بصريًا في شكل (١). ويمكن عند توفر الإمكان استخدام اختبار (ت) للعينات المرتبطة للتحقق من دلالة الفروق إحصائيًا. وتُستخدم نتائج هذا البحث لأغراضه فقط، وتُحفظ بيانات الطلاب بسرية دون ذكر أسماء في جداول النتائج، ويحق لأي طالب الانسحاب في أي وقت.</p>
+    <h3>٣-١٠ متتبع البرنامج التفاعلي</h3>
+    <p>أشّر على مهام كل يوم بعد إنجازها؛ تُحفظ علاماتك تلقائيًا في هذا الجهاز ويُحسب تقدمك في كل أسبوع وفي البرنامج كاملًا.</p>
+    <div id="tracker"></div>
+  </div>
+</section>
+
+<!-- عرض البيانات وتحليلها -->
+<section id="data">
+  <div class="wrap">
+    <p class="kicker">الفصل الرابع</p>
+    <h2>عرض البيانات وتحليلها</h2>
+    <p>تُعرض في هذا الفصل جداول النتائج ورسومها. الجداول والرسوم التفاعلية أدناه تبدأ فارغة وتُملأ من قياساتك الفعلية فقط — فلا توجد هنا أرقام افتراضية تُقدَّم على أنها نتائج حقيقية. أدخل قياساتك القبلية قبل بدء البرنامج والبعدية بعد انتهائه، وستُحسب نسبة التحسن ويُرسَم شكل (١) تلقائيًا.</p>
+    <h3>٤-١ إدخال قياسات اللياقة البدنية</h3>
+    <div id="measurements"></div>
+    <p class="small dim">تُحفظ القياسات تلقائيًا في هذا الجهاز، وتبقى عند إعادة فتح البحث.</p>
+
+    <div id="table-results" style="scroll-margin-top:6rem">
+      <p class="caption">جدول (٤): نتائج اختبارات اللياقة البدنية قبل البرنامج وبعده (من قياساتك المدخلة)</p>
+      <div class="table-box"><table>
+        <thead><tr><th>الاختبار</th><th>متوسط القياس القبلي</th><th>متوسط القياس البعدي</th><th>مقدار التغير</th><th>نسبة التحسن ٪</th></tr></thead>
+        <tbody id="resultsTableBody"></tbody>
+      </table></div>
+      <p class="small dim">مثال توضيحي لطريقة الحساب فقط (ليس نتيجة فعلية): إذا كان متوسط تمرين الضغط قبليًا (١٠) مرات وبعديًا (١٢) مرة، فإن مقدار التغير = ١٢ − ١٠ = مرتان، ونسبة التحسن = (٢ ÷ ١٠) × ١٠٠ = ٢٠٪. ويُطبق الأسلوب نفسه على بقية الاختبارات بعد إدخال البيانات الحقيقية. وعند تطبيق البحث على عينة كاملة تُدخل هنا متوسطات العينة بدل قياسات طالب واحد.</p>
+    </div>
+
+    <div id="figure-results" style="scroll-margin-top:6rem">
+      <p class="caption">شكل (١): مقارنة القياسات القبلية والبعدية لعناصر اللياقة البدنية</p>
+      <div id="resultsChart"></div>
+    </div>
+
+    <h3>٤-٢ ملخص استجابات الاستبيان</h3>
+    <div id="table-survey" style="scroll-margin-top:6rem">
+      <p class="caption">جدول (٥): ملخص استجابات الاستبيان حسب المحاور (من إجاباتك في ملحق ١)</p>
+      <div class="table-box"><table>
+        <thead><tr><th>المحور</th><th>متوسط الدرجة (من ٣)</th><th>التقدير</th></tr></thead>
+        <tbody id="surveyTableBody"></tbody>
+      </table></div>
+      <p class="small dim" id="surveySummary"></p>
+      <p class="small dim">وعند تطبيق البحث على العينة كاملة يُقارن متوسط كل محور قبل البرنامج وبعده لتحديد اتجاه التغير، كما في نموذج الجدول الأصلي.</p>
+    </div>
+
+    <h3>٤-٣ حاسبة مؤشر كتلة الجسم</h3>
+    <p>يُستخدم مؤشر كتلة الجسم لتقدير التركيب الجسمي ضمن عناصر اللياقة المرتبطة بالصحة:</p>
+    <div class="card">
+      <div class="grid2">
+        <label class="field"><span>الطول (سم)</span>
+          <input type="number" id="bmiHeight" inputmode="decimal" min="50" max="250" placeholder="مثال: 170" aria-label="الطول بالسنتيمتر">
+        </label>
+        <label class="field"><span>الوزن (كجم)</span>
+          <input type="number" id="bmiWeight" inputmode="decimal" min="10" max="300" placeholder="مثال: 65" aria-label="الوزن بالكيلوجرام">
+        </label>
+      </div>
+      <div id="bmiResult" aria-live="polite"></div>
+      <p class="small dim" style="margin-bottom:0">تنبيه: تصنيفات المؤشر أعلاه للبالغين، ويُستخدم مؤشرًا فرزًا أوليًا لا تشخيصًا؛ أما المراهقون فيُفسَّر مؤشرهم بمقارنته بمنحنيات النمو حسب العمر والجنس، ويُستشار الطبيب أو المختص عند الحاجة.</p>
+    </div>
+  </div>
+</section>
+
+<!-- مناقشة النتائج والخاتمة -->
+<section id="discussion">
+  <div class="wrap">
+    <p class="kicker">الفصل الخامس</p>
+    <h2>مناقشة النتائج والخاتمة</h2>
+    <h3>٥-١ مناقشة النتائج في ضوء أسئلة البحث وفرضياته</h3>
+    <p>تشير الأدبيات العلمية إلى أن الانتظام في النشاط البدني المتدرج يرتبط عادة بتحسن التحمل القلبي التنفسي والقوة العضلية والمرونة، وبشعور أفضل بالنشاط والمزاج والانتباه، وهو ما يتسق مع إرشادات منظمة الصحة العالمية (٢٠٢٠م) ومراجعة Rasberry وآخرين (٢٠١١م). غير أن الحكم النهائي على فرضيات هذا البحث يظل مرهونًا بالبيانات الفعلية التي ستُجمع من العينة؛ فإن أظهرت القياسات البعدية تحسنًا واضحًا قُبلت الفرضية الرئيسة ورُفضت الصفرية، وإن لم يظهر تحسن نُوقش ذلك في ضوء عوامل مثل قصر مدة البرنامج أو ضعف الالتزام أو ظروف القياس.</p>
+    <div id="discussionReading"></div>
+    <p>وبترتيب المناقشة وفق أسئلة البحث: يُجاب عن السؤال الأول من نتائج الاستبيان القبلي وجدول (٥)، وعن الثاني من مقارنة القياسين القبلي والبعدي في جدول (٤) وشكل (١)، وعن الثالث من محور الشعور بالنشاط والتركيز وربطه بنسبة إنجاز البرنامج، وعن الرابع من ملاحظات الطلاب أثناء التطبيق وبطاقة المتابعة اليومية.</p>
+    <h3>٥-٢ الاستنتاجات</h3>
+    <ol>
+      <li>النشاط البدني المنتظم ركيزة أساسية لصحة الطالب البدنية والنفسية والدراسية وفق الأدبيات الموثقة.</li>
+      <li>بلوغ (٦٠) دقيقة نشاطًا يوميًا هدف واقعي إذا جُمعت الدقائق من أنشطة متنوعة على مدار اليوم.</li>
+      <li>التدرج في المدة والشدة يجعل البرنامج آمنًا ومقبولًا لدى الطلاب ويزيد فرص الاستمرار فيه.</li>
+      <li>تقليل الخمول ووقت الشاشات وتنظيم النوم والتغذية عوامل مكملة لا تنفصل عن النشاط البدني.</li>
+    </ol>
+    <h3>٥-٣ التوصيات</h3>
+    <ul>
+      <li><strong>للطالب:</strong> اجعل الحركة عادة يومية، وابدأ بما تستطيع ثم تدرج، واختر نشاطًا تستمتع به لتستمر فيه.</li>
+      <li><strong>للمدرسة:</strong> حماية حصة التربية البدنية، وإضافة فواصل حركية قصيرة بين الحصص، وتنظيم مسابقات وأنشطة لاصفية متنوعة.</li>
+      <li><strong>للأسرة:</strong> تشجيع الأبناء على اللعب الحركي والمشي، وتنظيم وقت الشاشات، وتوفير غذاء صحي ونوم منتظم، والقدوة في ممارسة النشاط.</li>
+      <li><strong>للمعلم:</strong> متابعة لياقة الطلاب بقياسات دورية بسيطة، ومراعاة الفروق الفردية وتنبيهات السلامة.</li>
+    </ul>
+    <h3>٥-٤ مقترحات لدراسات مستقبلية</h3>
+    <ol>
+      <li>إطالة مدة البرنامج إلى ثمانية أسابيع ومقارنة أثره بالبرنامج الحالي.</li>
+      <li>مقارنة أثر أنواع مختلفة من النشاط (الألعاب الجماعية مقابل التمارين الفردية) في اللياقة والمزاج.</li>
+      <li>دراسة العلاقة بين النشاط البدني والتحصيل الدراسي الفعلي في مواد محددة.</li>
+      <li>تطبيق الدراسة على عينات أكبر وفئات عمرية مختلفة للتحقق من قابلية تعميم النتائج.</li>
+    </ol>
+    <h3>الخاتمة</h3>
+    <p>خلص هذا البحث إلى أن النشاط البدني المنتظم ليس ترفًا في حياة الطالب، بل ضرورة صحية وتربوية؛ فهو يقوي الجسم، ويحسن المزاج والتركيز، ويدعم التحصيل الدراسي، ويقي من مخاطر الخمول وزيادة الوزن. وقد قدم البحث إطارًا نظريًا موثقًا وبرنامجًا عمليًا متدرجًا وأدوات قياس جاهزة، بحيث يستطيع الطالب والمدرسة تحويل المعرفة الصحية إلى ممارسة يومية قابلة للقياس والمتابعة. ويبقى نجاح البرنامج مرهونًا بالالتزام والتدرج والسلامة، وبشراكة حقيقية بين الطالب والمدرسة والأسرة.</p>
+  </div>
+</section>
+
+<!-- المراجع -->
+<section id="references">
+  <div class="wrap">
+    <p class="kicker">المصادر</p>
+    <h2>المراجع والمصادر</h2>
+    <p class="small dim">جميع المراجع موثقة بروابطها الإلكترونية؛ اضغط الرابط للاطلاع على المصدر.</p>
+    <ol class="refs">
+      <li>منظمة الصحة العالمية. (٢٠٢٠م). <em>إرشادات منظمة الصحة العالمية بشأن النشاط البدني والسلوك الخامل</em>.<br>
+        <a class="ltr" href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noreferrer">https://www.who.int/news-room/fact-sheets/detail/physical-activity</a></li>
+      <li>Bull, F. C., Al-Ansari, S. S., Biddle, S., et al. (2020). World Health Organization 2020 guidelines on physical activity and sedentary behaviour. <em>British Journal of Sports Medicine</em>, 54(24), 1451–1462.<br>
+        <a class="ltr" href="https://doi.org/10.1136/bjsports-2020-102955" target="_blank" rel="noreferrer">https://doi.org/10.1136/bjsports-2020-102955</a></li>
+      <li>Rasberry, C. N., Lee, S. M., Robin, L., Laris, B. A., Russell, L. A., Coyle, K. K., &amp; Nihiser, A. J. (2011). The association between school-based physical activity, including physical education, and academic performance: A systematic review of the literature. <em>Preventive Medicine</em>, 52(Suppl 1), S10–S20.<br>
+        <a class="ltr" href="https://doi.org/10.1016/j.ypmed.2011.01.027" target="_blank" rel="noreferrer">https://doi.org/10.1016/j.ypmed.2011.01.027</a></li>
+      <li>منظمة الصحة العالمية — المكتب الإقليمي لشرق المتوسط. (د.ت). <em>المستويات الموصى بها للنشاط البدني من أجل الصحة</em>.<br>
+        <a class="ltr" href="https://www.emro.who.int/ar/health-education/physical-activity/recommended-levels-of-physical-activity-for-health.html" target="_blank" rel="noreferrer">https://www.emro.who.int/ar/health-education/physical-activity/recommended-levels-of-physical-activity-for-health.html</a></li>
+      <li>وزارة الصحة السعودية. (د.ت). <em>النشاط البدني</em> — التوعية الصحية.<br>
+        <a class="ltr" href="https://www.moh.gov.sa/healthawareness/educationalcontent/miscellaneous/pages/physical-activity.aspx" target="_blank" rel="noreferrer">https://www.moh.gov.sa/healthawareness/educationalcontent/miscellaneous/pages/physical-activity.aspx</a></li>
+      <li>Centers for Disease Control and Prevention. (2026). <em>Tips to support healthy routines for children and teens</em>.<br>
+        <a class="ltr" href="https://www.cdc.gov/healthy-weight-growth/tips-parents-caregivers/index.html" target="_blank" rel="noreferrer">https://www.cdc.gov/healthy-weight-growth/tips-parents-caregivers/index.html</a></li>
+    </ol>
+    <p class="small dim">ملحوظة: جميع المراجع موثقة أُخذت من مصادرها الإلكترونية الرسمية، وتم التحقق منها عند إعداد هذا البحث.</p>
+  </div>
+</section>
+
+<!-- الملاحق -->
+<section id="appendices">
+  <div class="wrap">
+    <p class="kicker">أدوات البحث</p>
+    <h2>الملاحق</h2>
+    <h3>ملحق (١): استبيان العادات الصحية</h3>
+    <p>عزيزي الطالب: اختر الخيار الذي يعبر عن عادتك الفعلية. لا توجد إجابة صحيحة أو خاطئة، وإجاباتك سرية وتُستخدم للبحث فقط.</p>
+    <div id="questionnaire"></div>
+
+    <h3>ملحق (٢): بطاقة القياسات والمتابعة</h3>
+    <p id="studentCard"></p>
+    <p><strong>أولًا: قياسات اللياقة البدنية</strong> — تُدخل في فصل «عرض البيانات وتحليلها» وتظهر هنا ملخصة:</p>
+    <div class="table-box"><table>
+      <thead><tr><th>الاختبار</th><th>القياس القبلي</th><th>القياس البعدي</th><th>التغير</th></tr></thead>
+      <tbody id="cardTableBody"></tbody>
+    </table></div>
+    <p><strong>ثانيًا: المتابعة الأسبوعية</strong> — نسبة إنجاز مهام كل أسبوع من متتبع البرنامج:</p>
+    <div class="table-box"><table>
+      <thead><tr><th>الأسبوع</th><th>هدف النشاط اليومي</th><th>نسبة إنجاز المهام</th></tr></thead>
+      <tbody id="cardWeeksBody"></tbody>
+    </table></div>
+    <p class="small dim">تُصوَّر هذه البطاقة بعدد طلاب العينة عند التطبيق الجماعي، ويحتفظ بها المعلم المشرف، وتُفرَّغ بياناتها في جدولي النتائج (٤) و(٥) بعد انتهاء البرنامج.</p>
+
+    <div class="card no-print">
+      <p style="font-weight:700;margin-top:0">إعادة تعيين المدخلات</p>
+      <p class="small dim">يمسح إجابات الاستبيان والقياسات وبيانات مؤشر كتلة الجسم وعلامات متتبع البرنامج لبدء التطبيق من جديد.</p>
+      <div id="resetArea">
+        <button type="button" class="btn btn-fire" id="resetBtn">مسح جميع المدخلات</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="t">أثر النشاط البدني المنتظم في تحسين الصحة واللياقة البدنية لدى الطلاب</p>
+  <p class="small dim">إعداد الطالب ابراهيم رضوان — الثالث ثانوي (أ) — ثانوية الركوبة — بإشراف أ. رفاعي عواجي — العام الدراسي ١٤٤٨هـ</p>
+</footer>
+
+<script>
+"use strict";
+/* ---------------- ثابتات البحث ---------------- */
+var SECTIONS = [
+  { id: "cover", label: "صفحة العنوان" },
+  { id: "declaration", label: "الإقرار" },
+  { id: "thanks", label: "الشكر والتقدير" },
+  { id: "abstract", label: "الملخص" },
+  { id: "indexes", label: "الفهارس" },
+  { id: "intro", label: "المقدمة" },
+  { id: "framework", label: "الإطار العام للدراسة" },
+  { id: "literature", label: "الأدبيات والدراسات السابقة" },
+  { id: "methodology", label: "المنهجية والإجراءات" },
+  { id: "data", label: "عرض البيانات وتحليلها" },
+  { id: "discussion", label: "مناقشة النتائج والخاتمة" },
+  { id: "references", label: "المراجع والمصادر" },
+  { id: "appendices", label: "الملاحق" }
+];
+var TABLES_INDEX = [
+  { id: "table-terms", label: "جدول (١): التعريفات الإجرائية لمصطلحات البحث" },
+  { id: "table-fitness", label: "جدول (٢): عناصر اللياقة البدنية وطرق قياسها الميدانية" },
+  { id: "table-program", label: "جدول (٣): خطة البرنامج العملي المتدرج (أربعة أسابيع)" },
+  { id: "table-results", label: "جدول (٤): نتائج اختبارات اللياقة البدنية قبل البرنامج وبعده" },
+  { id: "table-survey", label: "جدول (٥): ملخص استجابات الاستبيان حسب المحاور" }
+];
+var FIGURES_INDEX = [
+  { id: "figure-results", label: "شكل (١): مقارنة القياسات القبلية والبعدية لعناصر اللياقة" },
+  { id: "figure-program", label: "شكل (٢): تقدم تنفيذ برنامج الأسابيع الأربعة" }
+];
+var QUESTIONNAIRE = [
+  "أمارس نشاطًا بدنيًا لا يقل عن ٦٠ دقيقة يوميًا.",
+  "أشارك بفاعلية في حصة التربية البدنية.",
+  "أمشي أو أتحرك بدل الجلوس الطويل كلما أمكن.",
+  "أمارس تمارين تقوية العضلات ثلاث مرات أسبوعيًا.",
+  "أقضي أكثر من ساعتين يوميًا أمام الشاشات للترفيه.",
+  "آخذ فواصل حركية قصيرة أثناء المذاكرة.",
+  "أتناول الخضروات والفواكه يوميًا.",
+  "أشرب الماء بدل المشروبات الغازية والمحلاة.",
+  "أتناول وجبة الإفطار قبل الذهاب إلى المدرسة.",
+  "أنام عددًا كافيًا من الساعات وأستيقظ نشيطًا.",
+  "أشعر بالنشاط والحيوية خلال اليوم الدراسي.",
+  "أستطيع التركيز في الحصص دون شرود متكرر.",
+  "أشعر بتحسن مزاجي بعد ممارسة الرياضة.",
+  "أمارس النشاط البدني مع الأصدقاء أو الأسرة.",
+  "أرغب في الاستمرار في ممارسة النشاط البدني بانتظام."
+];
+var SURVEY_AXES = [
+  { label: "النشاط البدني اليومي", items: [1, 2, 3, 4, 14] },
+  { label: "الخمول ووقت الشاشات", items: [5, 6] },
+  { label: "التغذية الصحية وشرب الماء", items: [7, 8, 9] },
+  { label: "النوم والشعور بالنشاط والتركيز", items: [10, 11, 12, 13, 15] }
+];
+var METRICS = [
+  { key: "run6", label: "الجري ٦ دقائق", unit: "متر", hint: "المسافة المقطوعة جريًا أو مشيًا سريعًا خلال ٦ دقائق" },
+  { key: "pushups", label: "تمرين الضغط", unit: "مرة", hint: "عدد المرات الصحيحة خلال دقيقة واحدة" },
+  { key: "situps", label: "الجلوس من الرقود", unit: "مرة", hint: "عدد المرات خلال دقيقة واحدة" },
+  { key: "flexibility", label: "الجلوس والوصول (المرونة)", unit: "سم", hint: "مسافة الوصول بأصابع اليدين نحو القدمين" },
+  { key: "weight", label: "الوزن", unit: "كجم", hint: "يُقاس بالميزان نفسه وفي الوقت نفسه قدر الإمكان" }
+];
+var WEEKS = [
+  { n: 1, minutes: 30, content: "مشي سريع ولعب حر وألعاب جماعية خفيفة وإطالات بسيطة، وتقليل وقت الشاشات نصف ساعة." },
+  { n: 2, minutes: 40, content: "مشي وجري خفيف متقطع، ونط الحبل، وتمارين وزن الجسم (ضغط وقرفصاء) يومين." },
+  { n: 3, minutes: 50, content: "ألعاب كرة وسباقات قصيرة، وتقوية عضلات وعظام (وثب وتسلق آمن) ثلاثة أيام، ومرونة." },
+  { n: 4, minutes: 60, content: "نشاط متوسط إلى شديد متنوع، وتقوية عضلات وعظام ثلاثة أيام، وتثبيت العادة اليومية." }
+];
+var WEEK_NAMES = ["الأول", "الثاني", "الثالث", "الرابع"];
+var DAY_NAMES = ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"];
+var DAY_TASKS = [
+  { key: "activity", label: function (min) { return "نشاط بدني " + min + " دقيقة"; } },
+  { key: "strength", label: function () { return "تمارين تقوية عضلات أو عظام"; } },
+  { key: "screens", label: function () { return "تقليل وقت الشاشات الترفيهي"; } },
+  { key: "water", label: function () { return "شرب الماء وتجنب المشروبات المحلاة"; } },
+  { key: "sleep", label: function () { return "نوم كافٍ في وقت منتظم"; } }
+];
+
+/* ---------------- الحالة والحفظ في الجهاز ---------------- */
+var STORAGE_KEY = "health-fitness-research-ibrahim-radwan-v1";
+function emptyState() {
+  var m = {};
+  METRICS.forEach(function (x) { m[x.key] = { pre: "", post: "" }; });
+  return { answers: {}, measurements: m, height: "", weight: "", tracker: {} };
+}
+function cleanNum(v) { return typeof v === "string" && /^[0-9]*\.?[0-9]*$/.test(v) ? v : ""; }
+function loadState() {
+  var s = emptyState();
+  try {
+    var raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) return s;
+    var d = JSON.parse(raw);
+    if (d && typeof d === "object") {
+      if (d.answers) for (var k in d.answers) {
+        var item = Number(k), val = Number(d.answers[k]);
+        if (item >= 1 && item <= 15 && val >= 1 && val <= 3) s.answers[item] = val;
+      }
+      if (d.measurements) METRICS.forEach(function (x) {
+        var mm = d.measurements[x.key];
+        if (mm) s.measurements[x.key] = { pre: cleanNum(String(mm.pre == null ? "" : mm.pre)), post: cleanNum(String(mm.post == null ? "" : mm.post)) };
+      });
+      s.height = cleanNum(String(d.height == null ? "" : d.height));
+      s.weight = cleanNum(String(d.weight == null ? "" : d.weight));
+      if (d.tracker) for (var t in d.tracker) if (d.tracker[t]) s.tracker[t] = true;
+    }
+  } catch (e) { /* التخزين غير متاح: تعمل الصفحة دون حفظ */ }
+  return s;
+}
+var state = loadState();
+function saveState() {
+  try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+}
+
+/* ---------------- أدوات مساعدة ---------------- */
+function $(id) { return document.getElementById(id); }
+function fmt(n, digits) {
+  if (digits == null) digits = 1;
+  var r = Number(n.toFixed(digits));
+  return Number.isInteger(r) ? String(r) : r.toFixed(digits);
+}
+function parseNum(s) {
+  if (s == null || String(s).trim() === "") return null;
+  var n = Number(s);
+  return isFinite(n) && n >= 0 ? n : null;
+}
+function improvement(pre, post) {
+  if (pre === null || post === null || pre === 0) return null;
+  return ((post - pre) / pre) * 100;
+}
+function jump(id) {
+  $("menuNav").hidden = true;
+  $("menuBtn").setAttribute("aria-expanded", "false");
+  var el = $(id);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+var noticeTimer = null;
+function notice(msg) {
+  var el = $("notice");
+  el.textContent = msg;
+  el.hidden = false;
+  if (noticeTimer) clearTimeout(noticeTimer);
+  noticeTimer = setTimeout(function () { el.hidden = true; }, 5000);
+  el.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+/* ---------------- الفهرس والتنقل ---------------- */
+function buildIndexes() {
+  $("menuList").innerHTML = SECTIONS.map(function (s, i) {
+    return '<li><button type="button" data-jump="' + s.id + '" id="menu-' + s.id + '"><span class="num">' + (i + 1) + "</span>" + s.label + "</button></li>";
+  }).join("");
+  $("contentsIndex").innerHTML = SECTIONS.map(function (s, i) {
+    return '<li><button type="button" data-jump="' + s.id + '"><span class="num">' + (i + 1) + '</span><span class="grow">' + s.label + '</span><span class="arrow no-print" aria-hidden="true">◂</span></button></li>';
+  }).join("");
+  $("tablesIndex").innerHTML = TABLES_INDEX.map(function (t) {
+    return '<li><button type="button" data-jump="' + t.id + '"><span class="grow">' + t.label + '</span><span class="arrow no-print" aria-hidden="true">◂</span></button></li>';
+  }).join("");
+  $("figuresIndex").innerHTML = FIGURES_INDEX.map(function (f) {
+    return '<li><button type="button" data-jump="' + f.id + '"><span class="grow">' + f.label + '</span><span class="arrow no-print" aria-hidden="true">◂</span></button></li>';
+  }).join("");
+  document.querySelectorAll("[data-jump]").forEach(function (b) {
+    b.addEventListener("click", function () { jump(b.getAttribute("data-jump")); });
+  });
+}
+$("menuBtn").addEventListener("click", function () {
+  var nav = $("menuNav");
+  nav.hidden = !nav.hidden;
+  this.setAttribute("aria-expanded", String(!nav.hidden));
+});
+function initScrollSpy() {
+  var fill = $("readProgressFill"), bar = $("readProgress");
+  function onScroll() {
+    var el = document.documentElement;
+    var max = el.scrollHeight - el.clientHeight;
+    var p = max > 0 ? Math.min(el.scrollTop / max, 1) : 0;
+    fill.style.width = (p * 100) + "%";
+    bar.setAttribute("aria-valuenow", String(Math.round(p * 100)));
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var sec = SECTIONS.filter(function (s) { return s.id === e.target.id; })[0];
+        if (sec) $("activeLabel").textContent = sec.label;
+        SECTIONS.forEach(function (s) {
+          var b = $("menu-" + s.id);
+          if (b) b.classList.toggle("current", s.id === e.target.id);
+        });
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    SECTIONS.forEach(function (s) { var el = $(s.id); if (el) observer.observe(el); });
+  }
+}
+
+/* ---------------- الاستبيان ---------------- */
+function scoreOf() {
+  var total = 0, answered = 0;
+  for (var k in state.answers) {
+    var item = Number(k);
+    total += item === 5 ? 4 - state.answers[k] : state.answers[k];
+    answered++;
+  }
+  return { total: total, answered: answered };
+}
+function scoreInterpretation(total) {
+  if (total >= 38) return "عادات صحية ممتازة؛ حافظ عليها واجعلها قدوة لزملائك.";
+  if (total >= 30) return "عادات صحية جيدة، مع جوانب بسيطة يمكن تحسينها للوصول إلى المستوى الممتاز.";
+  if (total >= 22) return "عادات متوسطة تحتاج إلى تحسين؛ ركّز على المحور الأضعف في جدول (٥) وابدأ بالتدرج.";
+  return "عادات تحتاج إلى تغيير واضح؛ ابدأ بخطوات صغيرة منتظمة، فالبرنامج العملي في هذا البحث مصمم لذلك.";
+}
+function renderQuestionnaire() {
+  var sc = scoreOf();
+  var options = [{ v: 3, label: "دائمًا" }, { v: 2, label: "أحيانًا" }, { v: 1, label: "نادرًا" }];
+  var html = '<div class="meter no-print"><div class="track" role="progressbar" aria-valuenow="' + sc.answered +
+    '" aria-valuemin="0" aria-valuemax="15" aria-label="تقدم الإجابة عن الاستبيان"><div class="fill" style="width:' +
+    (sc.answered / 15) * 100 + '%"></div></div><span style="font-weight:600" class="small">أجبت عن ' + sc.answered + " من ١٥ عبارة</span></div>";
+  html += QUESTIONNAIRE.map(function (q, i) {
+    var item = i + 1;
+    var btns = options.map(function (o) {
+      var active = state.answers[item] === o.v;
+      return '<button type="button" class="opt" role="radio" aria-checked="' + active + '" aria-label="' + o.label +
+        " — العبارة " + item + '" data-answer-item="' + item + '" data-answer-value="' + o.v + '">' + o.label + "</button>";
+    }).join("");
+    return '<fieldset><legend>العبارة ' + item + '</legend><p class="q-text"><span class="q-num">' + item + ".</span> " + q +
+      '</p><div class="opt-row" role="radiogroup" aria-label="إجابة العبارة ' + item + '">' + btns + "</div></fieldset>";
+  }).join("");
+  if (sc.answered === 0) {
+    html += '<div class="score-box" aria-live="polite"><p class="dim" style="margin:0">أجب عن العبارات لتظهر نتيجتك هنا. تُحفظ إجاباتك تلقائيًا في هذا الجهاز.</p></div>';
+  } else {
+    html += '<div class="score-box" aria-live="polite"><p class="small dim" style="font-weight:600;margin:0">نتيجتك في استبيان العادات الصحية</p>' +
+      '<p class="score-num">' + sc.total + ' <span class="small dim">من ٤٥ درجة</span></p>' +
+      (sc.answered < 15
+        ? '<p class="small dim" style="margin:0">أكمل العبارات المتبقية (' + (15 - sc.answered) + ") للحصول على النتيجة النهائية والتفسير.</p>"
+        : '<p style="margin:0">' + scoreInterpretation(sc.total) + "</p>") + "</div>";
+  }
+  html += '<p class="small dim">طريقة التصحيح: دائمًا = ٣، أحيانًا = ٢، نادرًا = ١، وتُعكس الدرجة في العبارة (٥) لأنها عبارة سلبية الاتجاه. المجموع الأقصى ٤٥ درجة، وكلما ارتفع دلّ على عادات صحية أفضل. التفسير إرشادي لأغراض البحث المدرسي.</p>';
+  $("questionnaire").innerHTML = html;
+  $("questionnaire").querySelectorAll("[data-answer-item]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      state.answers[b.getAttribute("data-answer-item")] = Number(b.getAttribute("data-answer-value"));
+      saveState();
+      renderQuestionnaire();
+      renderSurveyTable();
+      renderDiscussion();
+    });
+  });
+}
+
+/* ---------------- القياسات ---------------- */
+function changeText(m) {
+  var pre = parseNum(state.measurements[m.key].pre);
+  var post = parseNum(state.measurements[m.key].post);
+  var pct = improvement(pre, post);
+  if (pct === null) return "";
+  var base = "مقدار التغير: " + fmt(post - pre) + " " + m.unit + " — ";
+  if (m.key === "weight") return base + "نسبة التغير " + (pct > 0 ? "+" : "") + fmt(pct) + "٪";
+  if (pct > 0) return base + '<span class="up">تحسن بنسبة ' + fmt(pct) + "٪ ▲</span>";
+  if (pct < 0) return base + '<span class="down">تراجع بنسبة ' + fmt(Math.abs(pct)) + "٪ ▼</span>";
+  return base + "لا تغير";
+}
+function buildMeasurements() {
+  $("measurements").innerHTML = METRICS.map(function (m) {
+    return '<div class="card" style="margin-bottom:.75rem"><p class="metric-title">' + m.label +
+      ' <span class="small dim" style="font-weight:400">(' + m.unit + ')</span></p><p class="metric-hint">' + m.hint + "</p>" +
+      '<div class="grid2">' +
+      '<label class="field"><span>القياس القبلي</span><input type="number" inputmode="decimal" min="0" placeholder="أدخل قياسك" aria-label="' +
+      m.label + ' — القياس القبلي" data-metric="' + m.key + '" data-field="pre" value="' + state.measurements[m.key].pre + '"></label>' +
+      '<label class="field"><span>القياس البعدي</span><input type="number" inputmode="decimal" min="0" placeholder="أدخل قياسك" aria-label="' +
+      m.label + ' — القياس البعدي" data-metric="' + m.key + '" data-field="post" value="' + state.measurements[m.key].post + '"></label>' +
+      '</div><p class="change" id="change-' + m.key + '" aria-live="polite"></p></div>';
+  }).join("");
+  $("measurements").querySelectorAll("input[data-metric]").forEach(function (inp) {
+    inp.addEventListener("input", function () {
+      state.measurements[inp.getAttribute("data-metric")][inp.getAttribute("data-field")] = inp.value;
+      saveState();
+      updateDerived();
+    });
+  });
+  METRICS.forEach(function (m) { $("change-" + m.key).innerHTML = changeText(m); });
+}
+
+/* ---------------- جدول النتائج والرسم البياني ---------------- */
+function renderResultsTable() {
+  $("resultsTableBody").innerHTML = METRICS.map(function (m) {
+    var pre = parseNum(state.measurements[m.key].pre);
+    var post = parseNum(state.measurements[m.key].post);
+    var pct = improvement(pre, post);
+    return "<tr><td>" + m.label + " (" + m.unit + ")</td><td>" + (pre !== null ? fmt(pre) : "—") + "</td><td>" +
+      (post !== null ? fmt(post) : "—") + "</td><td>" + (pre !== null && post !== null ? fmt(post - pre) : "—") + "</td><td>" +
+      (pct !== null ? (m.key === "weight" && pct > 0 ? "+" : "") + fmt(pct) + "٪" : "—") + "</td></tr>";
+  }).join("");
+}
+function renderChart() {
+  var rows = METRICS.map(function (m) {
+    return { m: m, pre: parseNum(state.measurements[m.key].pre), post: parseNum(state.measurements[m.key].post) };
+  }).filter(function (r) { return r.pre !== null || r.post !== null; });
+  if (rows.length === 0) {
+    $("resultsChart").innerHTML = '<div class="dashed"><p style="font-size:1.1rem;font-weight:700;margin:0">أدخل قياساتك</p>' +
+      '<p class="small" style="margin:.25rem 0 0">الرسم فارغ الآن لأنه يُبنى من قياساتك الفعلية فقط. أدخل القياس القبلي قبل البرنامج والبعدي بعده، وسيظهر الرسم تلقائيًا.</p></div>';
+    return;
+  }
+  var W = 680, blockH = 92, H = rows.length * blockH + 8;
+  var barX = 118, barW = 492, rightEdge = barX + barW; /* الأعمدة تنمو من اليمين */
+  var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="رسم بياني يقارن القياسات القبلية والبعدية">';
+  rows.forEach(function (r, i) {
+    var y = i * blockH + 6;
+    var max = Math.max(r.pre || 0, r.post || 0, 1);
+    var pct = improvement(r.pre, r.post);
+    var pctText = "";
+    if (pct !== null && r.m.key !== "weight") pctText = " — " + (pct >= 0 ? "تحسن " : "تراجع ") + fmt(Math.abs(pct)) + "٪";
+    if (pct !== null && r.m.key === "weight") pctText = " — تغير " + (pct > 0 ? "+" : "") + fmt(pct) + "٪";
+    svg += '<text x="' + (W - 4) + '" y="' + (y + 16) + '" text-anchor="end" font-size="16" font-weight="700" fill="var(--text)">' +
+      r.m.label + pctText + "</text>";
+    [{ v: r.pre, label: "قبلي", fill: "var(--dim)" }, { v: r.post, label: "بعدي", fill: "var(--fire)" }].forEach(function (bar, j) {
+      var by = y + 26 + j * 30;
+      svg += '<text x="' + (W - 4) + '" y="' + (by + 15) + '" text-anchor="end" font-size="13" font-weight="600" fill="var(--dim)">' + bar.label + "</text>";
+      svg += '<rect x="' + barX + '" y="' + by + '" width="' + barW + '" height="20" rx="5" fill="var(--surface-alt)"/>';
+      if (bar.v !== null) {
+        var w = Math.max((bar.v / max) * barW, 4);
+        svg += '<rect x="' + (rightEdge - w) + '" y="' + by + '" width="' + w + '" height="20" rx="5" fill="' + bar.fill + '"/>';
+      }
+      svg += '<text x="' + (barX - 8) + '" y="' + (by + 15) + '" text-anchor="end" font-size="13" font-weight="600" fill="var(--text)">' +
+        (bar.v !== null ? fmt(bar.v) + " " + r.m.unit : "—") + "</text>";
+    });
+  });
+  svg += "</svg>";
+  $("resultsChart").innerHTML = '<div class="chart-box"><div class="legend">' +
+    '<span><i style="background:var(--dim)"></i>قبلي</span><span><i style="background:var(--fire)"></i>بعدي</span></div>' + svg + "</div>";
+}
+
+/* ---------------- جدول الاستبيان ---------------- */
+function renderSurveyTable() {
+  $("surveyTableBody").innerHTML = SURVEY_AXES.map(function (axis) {
+    var vals = axis.items.map(function (item) {
+      var a = state.answers[item];
+      return a === undefined ? null : item === 5 ? 4 - a : a;
+    }).filter(function (v) { return v !== null; });
+    var mean = vals.length ? vals.reduce(function (s, v) { return s + v; }, 0) / vals.length : null;
+    var grade = mean === null ? "لم تُجب بعد" : mean >= 2.5 ? "مرتفع" : mean >= 1.8 ? "متوسط" : "منخفض — يحتاج تحسينًا";
+    return "<tr><td>" + axis.label + "</td><td>" + (mean !== null ? fmt(mean, 2) : "—") + "</td><td>" + grade + "</td></tr>";
+  }).join("");
+  var sc = scoreOf();
+  var txt = sc.answered === 15
+    ? "نتيجتك الكلية في الاستبيان " + sc.total + " من ٤٥ درجة. " + scoreInterpretation(sc.total)
+    : sc.answered > 0
+      ? "أجبت عن " + sc.answered + " من ١٥ عبارة؛ أكمل الاستبيان في ملحق (١) لتكتمل المحاور والنتيجة."
+      : "لم تُجب عن الاستبيان بعد؛ انتقل إلى ملحق (١) للإجابة، وسيُملأ هذا الجدول تلقائيًا.";
+  $("surveySummary").innerHTML = txt +
+    ' <button type="button" class="no-print" id="goSurvey" style="background:none;border:none;color:var(--fire);font-weight:700;text-decoration:underline;padding:0">الذهاب إلى الاستبيان</button>';
+  $("goSurvey").addEventListener("click", function () { jump("appendices"); });
+}
+
+/* ---------------- مؤشر كتلة الجسم ---------------- */
+function bmiValue() {
+  var h = parseNum(state.height), w = parseNum(state.weight);
+  return h && w && h > 0 ? w / Math.pow(h / 100, 2) : null;
+}
+function renderBmi() {
+  var bmi = bmiValue();
+  var box = $("bmiResult");
+  if (bmi === null) {
+    box.innerHTML = '<p class="small dim center" style="margin:.75rem 0 0">أدخل طولك ووزنك لحساب مؤشر كتلة الجسم (الوزن ÷ مربع الطول بالمتر).</p>';
+    return;
+  }
+  var cat = bmi < 18.5 ? { label: "نقص في الوزن", color: "var(--fire)" }
+    : bmi < 25 ? { label: "وزن صحي", color: "var(--lime)" }
+    : bmi < 30 ? { label: "زيادة في الوزن", color: "var(--fire)" }
+    : { label: "سمنة", color: "var(--fire)" };
+  var marker = Math.min(Math.max(((bmi - 14) / (40 - 14)) * 100, 0), 100);
+  box.innerHTML = '<p class="center" style="margin:.75rem 0 0">مؤشر كتلة جسمك: <span style="font-size:1.8rem;font-weight:800;color:var(--accent)">' +
+    fmt(bmi) + '</span> <strong style="color:' + cat.color + '">(' + cat.label + ")</strong></p>" +
+    '<div class="bmi-scale"><div class="bmi-bar">' +
+    '<div style="width:17.3%;background:#38bdf8"></div><div style="width:25%;background:var(--lime)"></div>' +
+    '<div style="width:19.2%;background:#fbbf24"></div><div style="width:38.5%;background:#f87171"></div></div>' +
+    '<div class="bmi-marker" style="left:calc(' + marker + '% - 3px)"></div></div>' +
+    '<div class="bmi-ticks"><span>14</span><span>18.5</span><span>25</span><span>30</span><span>40</span></div>';
+}
+
+/* ---------------- متتبع الأسابيع الأربعة ---------------- */
+var currentWeek = 1;
+function weekDoneCount(n) {
+  var c = 0;
+  for (var k in state.tracker) if (k.indexOf("w" + n + "-") === 0) c++;
+  return c;
+}
+function renderTracker() {
+  var totalTasks = 4 * 7 * DAY_TASKS.length;
+  var doneCount = Object.keys(state.tracker).length;
+  var overall = Math.round((doneCount / totalTasks) * 100);
+  var weekInfo = WEEKS[currentWeek - 1];
+  var html = '<div id="figure-program" class="card" style="scroll-margin-top:6rem"><p class="caption">شكل (٢): تقدم تنفيذ برنامج الأسابيع الأربعة</p>';
+  html += WEEKS.map(function (wk) {
+    var pct = Math.round((weekDoneCount(wk.n) / (7 * DAY_TASKS.length)) * 100);
+    return '<div class="week-progress"><span class="lbl">الأسبوع ' + WEEK_NAMES[wk.n - 1] +
+      '</span><div class="track"><div class="fill" style="width:' + pct + '%"></div></div><span class="pct">' + pct + "٪</span></div>";
+  }).join("");
+  html += '<p class="center" style="font-weight:700;margin:.5rem 0 0" aria-live="polite">إجمالي إنجاز البرنامج: <span style="color:var(--fire)">' +
+    overall + "٪</span>" + (overall === 100 ? " — أحسنت! أكملت البرنامج كاملًا." : overall >= 50 ? " — تجاوزت النصف، واصل!" : "") + "</p></div>";
+
+  html += '<div class="week-tabs no-print" role="tablist" aria-label="اختيار الأسبوع" style="margin-top:1rem">' + WEEKS.map(function (wk) {
+    return '<button type="button" class="week-tab" role="tab" aria-selected="' + (currentWeek === wk.n) +
+      '" aria-label="الأسبوع ' + wk.n + " — هدف " + wk.minutes + ' دقيقة يوميًا" data-week="' + wk.n + '">الأسبوع ' + wk.n +
+      "<small>" + wk.minutes + " دقيقة/يوم</small></button>";
+  }).join("") + "</div>";
+  html += '<p class="alt"><strong>محتوى الأسبوع ' + weekInfo.n + ":</strong> " + weekInfo.content + "</p>";
+  html += DAY_NAMES.map(function (day, d) {
+    var dayNum = d + 1;
+    var dayDone = DAY_TASKS.filter(function (t) { return state.tracker["w" + currentWeek + "-d" + dayNum + "-" + t.key]; }).length;
+    var tasks = DAY_TASKS.map(function (t) {
+      var key = "w" + currentWeek + "-d" + dayNum + "-" + t.key;
+      var checked = !!state.tracker[key];
+      return '<label class="task' + (checked ? " done" : "") + '"><input type="checkbox" data-task="' + key + '"' +
+        (checked ? " checked" : "") + ' aria-label="' + t.label(weekInfo.minutes) + " — " + day + "، الأسبوع " + currentWeek +
+        '"><span>' + t.label(weekInfo.minutes) + "</span></label>";
+    }).join("");
+    return "<fieldset><legend>مهام يوم " + day + " من الأسبوع " + currentWeek + '</legend><p class="day-head">' + day +
+      '<span class="small" style="color:' + (dayDone === DAY_TASKS.length ? "var(--lime)" : "var(--dim)") + '">' + dayDone + "/" +
+      DAY_TASKS.length + (dayDone === DAY_TASKS.length ? " ✓ اكتمل اليوم" : "") + "</span></p>" + tasks + "</fieldset>";
+  }).join("");
+  html += '<p class="small dim">تُحفظ علامات الإنجاز تلقائيًا في هذا الجهاز، وتبقى عند إعادة فتح البحث.</p>';
+  $("tracker").innerHTML = html;
+  $("tracker").querySelectorAll("[data-week]").forEach(function (b) {
+    b.addEventListener("click", function () { currentWeek = Number(b.getAttribute("data-week")); renderTracker(); });
+  });
+  $("tracker").querySelectorAll("[data-task]").forEach(function (cb) {
+    cb.addEventListener("change", function () {
+      var key = cb.getAttribute("data-task");
+      if (cb.checked) state.tracker[key] = true; else delete state.tracker[key];
+      saveState();
+      renderTracker();
+      renderCard();
+    });
+  });
+}
+
+/* ---------------- مناقشة مباشرة وبطاقة الملحق ---------------- */
+function renderDiscussion() {
+  var measured = METRICS.filter(function (m) { return m.key !== "weight"; }).map(function (m) {
+    return { m: m, pct: improvement(parseNum(state.measurements[m.key].pre), parseNum(state.measurements[m.key].post)) };
+  }).filter(function (r) { return r.pct !== null; });
+  var box = $("discussionReading");
+  if (measured.length === 0) {
+    box.innerHTML = '<div class="dashed" style="padding:1rem">لم تُدخل قياسات قبلية وبعدية بعد؛ عند إدخالها في فصل «عرض البيانات» ستظهر هنا قراءة مباشرة لنتائجك وعلاقتها بالفرضيات.</div>';
+    return;
+  }
+  var improved = measured.filter(function (r) { return r.pct > 0; });
+  var verdict = improved.length === measured.length
+    ? "تحسنت جميع العناصر المقاسة، وهذا يتسق مع الفرضية الرئيسة ويدعم رفض الفرضية الصفرية على مستوى قياساتك الشخصية، ويتوافق مع ما توصلت إليه الأدبيات."
+    : improved.length > 0
+      ? "تحسن " + improved.length + " من " + measured.length + " عناصر مقاسة؛ تحققٌ جزئي للفرضية الرئيسة يستحق مناقشة أسباب عدم تحسن بقية العناصر (الالتزام، مدة البرنامج، ظروف القياس)."
+      : "لم يظهر تحسن في العناصر المقاسة؛ تبقى الفرضية الصفرية قائمة على مستوى قياساتك، ويُناقش ذلك في ضوء الالتزام بالبرنامج ومدته وظروف القياس.";
+  var sc = scoreOf();
+  box.innerHTML = '<div class="accent-box" aria-live="polite"><p style="font-weight:700;margin-top:0">قراءة مباشرة من قياساتك المدخلة:</p><ul>' +
+    measured.map(function (r) {
+      return "<li>" + r.m.label + ": " + (r.pct > 0 ? "تحسن بنسبة " + fmt(r.pct) + "٪" : r.pct < 0 ? "تراجع بنسبة " + fmt(Math.abs(r.pct)) + "٪" : "لا تغير") + ".</li>";
+    }).join("") + '</ul><p style="margin-bottom:0">' + verdict + "</p>" +
+    (sc.answered === 15 ? '<p style="margin-bottom:0">ونتيجتك في استبيان العادات الصحية ' + sc.total + " من ٤٥ درجة؛ " + scoreInterpretation(sc.total) + "</p>" : "") +
+    "</div>";
+}
+function renderCard() {
+  var bmi = bmiValue();
+  var txt = "بطاقة الطالب: ابراهيم رضوان — الصف: الثالث ثانوي (أ)";
+  if (state.height) txt += " — الطول: " + state.height + " سم";
+  if (state.weight) txt += " — الوزن: " + state.weight + " كجم";
+  txt += bmi !== null ? " — مؤشر كتلة الجسم: " + fmt(bmi)
+    : " — أدخل طولك ووزنك في حاسبة مؤشر كتلة الجسم بفصل عرض البيانات لتكتمل البطاقة.";
+  $("studentCard").textContent = txt;
+  $("cardTableBody").innerHTML = METRICS.map(function (m) {
+    var pre = parseNum(state.measurements[m.key].pre);
+    var post = parseNum(state.measurements[m.key].post);
+    return "<tr><td>" + m.label + " (" + m.unit + ")</td><td>" + (pre !== null ? fmt(pre) : "—") + "</td><td>" +
+      (post !== null ? fmt(post) : "—") + "</td><td>" + (pre !== null && post !== null ? fmt(post - pre) : "—") + "</td></tr>";
+  }).join("");
+  $("cardWeeksBody").innerHTML = WEEKS.map(function (w) {
+    var pct = Math.round((weekDoneCount(w.n) / (7 * DAY_TASKS.length)) * 100);
+    return "<tr><td>" + WEEK_NAMES[w.n - 1] + "</td><td>" + w.minutes + " دقيقة</td><td>" + pct + "٪</td></tr>";
+  }).join("");
+}
+function updateDerived() {
+  METRICS.forEach(function (m) { var el = $("change-" + m.key); if (el) el.innerHTML = changeText(m); });
+  renderResultsTable();
+  renderChart();
+  renderDiscussion();
+  renderCard();
+}
+
+/* ---------------- الطباعة وإعادة التعيين ---------------- */
+function openAllDetails() {
+  document.querySelectorAll("details.expand").forEach(function (d) { d.open = true; });
+}
+$("printBtn").addEventListener("click", function () {
+  document.body.classList.add("print-mode");
+  $("printBar").hidden = false;
+  openAllDetails();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+$("exitPrintBtn").addEventListener("click", function () {
+  document.body.classList.remove("print-mode");
+  $("printBar").hidden = true;
+});
+window.addEventListener("beforeprint", openAllDetails);
+
+$("resetBtn").addEventListener("click", function () {
+  $("resetArea").innerHTML =
+    '<div style="display:flex;flex-wrap:wrap;gap:.5rem">' +
+    '<button type="button" class="btn" id="resetConfirm" style="background:var(--fire);color:#fff">نعم، امسح كل المدخلات</button>' +
+    '<button type="button" class="btn btn-ghost" id="resetCancel">إلغاء</button></div>';
+  $("resetCancel").addEventListener("click", function () { location.reload(); });
+  $("resetConfirm").addEventListener("click", function () {
+    state = emptyState();
+    saveState();
+    buildMeasurements();
+    renderQuestionnaire();
+    renderSurveyTable();
+    renderTracker();
+    $("bmiHeight").value = "";
+    $("bmiWeight").value = "";
+    renderBmi();
+    updateDerived();
+    $("resetArea").innerHTML = '<button type="button" class="btn btn-fire" id="resetBtn2">مسح جميع المدخلات</button>';
+    notice("تم مسح جميع المدخلات. يمكنك البدء من جديد.");
+  });
+});
+
+/* ---------------- التهيئة ---------------- */
+buildIndexes();
+buildMeasurements();
+renderQuestionnaire();
+renderSurveyTable();
+renderTracker();
+$("bmiHeight").value = state.height;
+$("bmiWeight").value = state.weight;
+$("bmiHeight").addEventListener("input", function () { state.height = this.value; saveState(); renderBmi(); renderCard(); });
+$("bmiWeight").addEventListener("input", function () { state.weight = this.value; saveState(); renderBmi(); renderCard(); });
+renderBmi();
+updateDerived();
+initScrollSpy();
+</script>
+</body>
+</html>
